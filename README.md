@@ -47,7 +47,7 @@ ssh -i Devops.pem ec2-user@<APP-SERVER-IP>
 
 ```bash
 sudo yum install mysql-server
-mysql -h <RDS-ENDPOINT> -P 3306 -u <DB-USERNAME> -p
+mysql -h <tierdb.cpk8oagkgyaz.ap-south-1.rds.amazonaws.com> -P 3306 -u <tierdatabase> -p
 ```
 
 Execute SQL commands from `commands.sql`.
